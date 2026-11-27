@@ -1,0 +1,19 @@
+# Configurazioni locali di VS Code
+.vscode/
+
+# File generati dalla compilazione C
+*.exe
+*.out
+*.o
+*.obj
+build/
+
+# File temporanei degli editor
+*.swp
+*.swo
+*~
+
+# File generati dai sistemi operativi
+.DS_Store
+Thumbs.db
+Desktop.ini
