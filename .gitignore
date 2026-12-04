@@ -1,6 +1,9 @@
 # Configurazioni locali di VS Code
 .vscode/
 
+# Configurazione di VIM
+*.vim
+
 # File generati dalla compilazione C
 *.exe
 *.out
